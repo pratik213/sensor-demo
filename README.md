@@ -1,5 +1,7 @@
 # Sensor Demo
 
+**Live demo:** https://sensor-demo-web.onrender.com
+
 A small IoT data pipeline: simulated soil-moisture sensors send readings to a FastAPI
 API, which stores them in PostgreSQL, and a Vue dashboard charts them live.
 
