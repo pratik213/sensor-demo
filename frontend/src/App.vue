@@ -14,7 +14,8 @@ import {
 // Chart.js only includes the pieces we register, which keeps the bundle small.
 ChartJS.register(LineElement, PointElement, LinearScale, CategoryScale, Title, Tooltip)
 
-const API_URL = 'http://localhost:8000'
+// Set VITE_API_URL at build time (Render does this); falls back to the local API.
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000'
 const REFRESH_MS = 10000
 const POINTS = 30
 
